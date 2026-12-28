@@ -7,5 +7,4 @@ export default function Input({ type, placeholder, onChange, icon } : { type: st
             <input className="outline-0" type={type} placeholder={placeholder} onChange={onChange} />
         </div>
     )
-    
 }
